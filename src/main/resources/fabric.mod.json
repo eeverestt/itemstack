@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "itemstack",
+  "version": "${version}",
+  "name": "ItemStack",
+  "description": "baller",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/itemstack/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.everest.itemstack.data.ItemstackDataGenerator"
+    ],
+    "client": [
+      "com.everest.itemstack.client.ItemStackClient"
+    ],
+    "main": [
+      "com.everest.itemstack.ItemStack"
+    ]
+  },
+  "mixins": [
+    "itemstack.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
